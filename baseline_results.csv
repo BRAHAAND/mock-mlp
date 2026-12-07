@@ -1,0 +1,9 @@
+method,split,n,T_C,UV_Wm2,B_mT
+linear_decoupling,val,3349,16.1,10.58,115.18
+linear_decoupling,test_iid,3349,15.91,10.09,109.13
+linear_decoupling,holdout_R1,3683,4.12,3.89,23.44
+linear_decoupling,holdout_R2,1196,25.64,19.17,33.38
+numerical_inversion,val,3349,3.62,4.64,18.8
+numerical_inversion,test_iid,3349,3.6,4.42,18.19
+numerical_inversion,holdout_R1,3683,3.81,3.65,18.5
+numerical_inversion,holdout_R2,1196,6.25,8.21,26.8
